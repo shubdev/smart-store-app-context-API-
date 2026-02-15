@@ -1,0 +1,158 @@
+[
+    {
+        "id": 1,
+        "title": "iPhone 15 Pro",
+        "description": "A top-tier Apple mobile device with a titanium frame and a ProMotion display.",
+        "price": 999.99,
+        "currency": "USD",
+        "brand": "Apple",
+        "category": "smartphones",
+        "images": [
+            "https://images.unsplash.com/photo-1695048133142-1a20484d2569",
+            "https://images.unsplash.com/photo-1695622210147-1b8c9b2f0e3f"
+        ]
+    },
+    {
+        "id": 2,
+        "title": "iPhone 15",
+        "description": "Powerful and sleek smartphone with advanced camera and A16 chip.",
+        "price": 799.99,
+        "currency": "USD",
+        "brand": "Apple",
+        "category": "smartphones",
+        "images": [
+            "https://images.unsplash.com/photo-1603898037225-1c5d0b2d0d44",
+            "https://images.unsplash.com/photo-1580910051074-3eb694886505"
+        ]
+    },
+    {
+        "id": 3,
+        "title": "MacBook Air (M2)",
+        "description": "Lightweight laptop with M2 chip delivering powerful performance.",
+        "price": 1099.00,
+        "currency": "USD",
+        "brand": "Apple",
+        "category": "laptops",
+        "images": [
+            "https://images.unsplash.com/photo-1517336714731-489689fd1ca8",
+            "https://images.unsplash.com/photo-1496181133206-80ce9b88a853"
+        ]
+    },
+    {
+        "id": 4,
+        "title": "MacBook Pro 16-inch (M3 Pro)",
+        "description": "High-performance laptop for developers and creative professionals.",
+        "price": 2499.00,
+        "currency": "USD",
+        "brand": "Apple",
+        "category": "laptops",
+        "images": [
+            "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9",
+            "https://images.unsplash.com/photo-1519389950473-47ba0277781c"
+        ]
+    },
+    {
+        "id": 5,
+        "title": "iPad 10th Generation",
+        "description": "Versatile tablet perfect for work, creativity, and entertainment.",
+        "price": 449.00,
+        "currency": "USD",
+        "brand": "Apple",
+        "category": "tablets",
+        "images": [
+            "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0",
+            "https://images.unsplash.com/photo-1585790050230-5dd28404ccb9"
+        ]
+    },
+    {
+        "id": 6,
+        "title": "iPad Mini (6th Gen)",
+        "description": "Compact tablet with powerful A15 chip and vibrant display.",
+        "price": 499.00,
+        "currency": "USD",
+        "brand": "Apple",
+        "category": "tablets",
+        "images": [
+            "https://images.unsplash.com/photo-1580913428735-bd3c269d6a82",
+            "https://images.unsplash.com/photo-1561154464-82e9adf32764"
+        ]
+    },
+    {
+        "id": 7,
+        "title": "Apple Watch Ultra 2",
+        "description": "Rugged smartwatch built for adventure with advanced tracking features.",
+        "price": 799.00,
+        "currency": "USD",
+        "brand": "Apple",
+        "category": "wearables",
+        "images": [
+            "https://images.unsplash.com/photo-1603791440384-56cd371ee9a7",
+            "https://images.unsplash.com/photo-1579586337278-3befd40fd17a"
+        ]
+    },
+    {
+        "id": 8,
+        "title": "AirPods Pro (2nd Gen)",
+        "description": "Premium earbuds with adaptive transparency and spatial audio.",
+        "price": 249.00,
+        "currency": "USD",
+        "brand": "Apple",
+        "category": "audio",
+        "images": [
+            "https://images.unsplash.com/photo-1588422333078-1c87a8b1b0f5",
+            "https://images.unsplash.com/photo-1603351154351-5e2d0600bb77"
+        ]
+    },
+    {
+        "id": 9,
+        "title": "AirPods (3rd Gen)",
+        "description": "Wireless earbuds with spatial audio and improved battery life.",
+        "price": 179.00,
+        "currency": "USD",
+        "brand": "Apple",
+        "category": "audio",
+        "images": [
+            "https://images.unsplash.com/photo-1590658268037-6bf12165a8df",
+            "https://images.unsplash.com/photo-1606813909359-17f3f05d5c36"
+        ]
+    },
+    {
+        "id": 10,
+        "title": "Mac Studio (M2 Max)",
+        "description": "Professional desktop powerhouse for demanding workflows.",
+        "price": 1999.00,
+        "currency": "USD",
+        "brand": "Apple",
+        "category": "desktops",
+        "images": [
+            "https://images.unsplash.com/photo-1587202372775-e229f172b9d7",
+            "https://images.unsplash.com/photo-1593642532400-2682810df593"
+        ]
+    },
+    {
+        "id": 11,
+        "title": "Apple TV 4K",
+        "description": "Stream movies and shows in stunning 4K HDR quality.",
+        "price": 129.00,
+        "currency": "USD",
+        "brand": "Apple",
+        "category": "entertainment",
+        "images": [
+            "https://images.unsplash.com/photo-1593784991095-a205069470b6",
+            "https://images.unsplash.com/photo-1586899028174-e7098604235b"
+        ]
+    },
+    {
+        "id": 12,
+        "title": "HomePod (2nd Gen)",
+        "description": "Smart speaker with immersive sound and Siri intelligence.",
+        "price": 299.00,
+        "currency": "USD",
+        "brand": "Apple",
+        "category": "smart-home",
+        "images": [
+            "https://images.unsplash.com/photo-1587829741301-dc798b83add3",
+            "https://images.unsplash.com/photo-1558089687-f282ffcbc0d4"
+        ]
+    }
+]
