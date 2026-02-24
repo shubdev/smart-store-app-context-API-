@@ -8,7 +8,6 @@ function App() {
 
   const [cartList, setCartList] = useState([]);  //onclick pe store product data to show on cart page.
   const [wishList, setWishList] = useState([]);
-  console.log("cartlist", cartList);
   const [toggleTheme, setToggleTheme] = useState(false);
 
 
@@ -135,7 +134,6 @@ function App() {
                         ? "bg-red-100 text-red-600"
                         : "bg-gray-100 text-gray-700 hover:bg-gray-200"}
                       `}>
-
                     {
                       isInWishlist == true ? "❤️" : "🤍"
                     }
